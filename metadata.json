@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Portfolio",
+  "description": "An immersive and highly interactive modern portfolio website for developers and designers, featuring custom preloader, fluid animations, dynamic typing, dark/light modes, project showcase filter, and a smooth responsive design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

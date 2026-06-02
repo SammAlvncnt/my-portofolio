@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --breakpoint-mobile: 768px;
+  --breakpoint-tablet: 1024px;
+  --breakpoint-desktop: 1280px;
+}
+
+/* CSS Reset & Scroll adjustments */
+html, body {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Global focus outlines for WCAG AA compliance (Requirement 13.3) */
+input:focus, textarea:focus {
+  outline: 2px solid #6366f1 !important;
+  outline-offset: 1px;
+}
+
+button:focus-visible, a:focus-visible, [tabindex="0"]:focus-visible {
+  outline: 3px solid #6366f1 !important;
+  outline-offset: 3px;
+}
+
+/* Slow spin animations for hero vector layers */
+@keyframes spin-slow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.duration-3000 {
+  animation: spin-slow 8s linear infinite;
+}
